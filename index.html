@@ -122,25 +122,27 @@
   .hero-under .lead strong{color:var(--accent)}
 
   /* フォローボタン */
-  .follow-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+  .follow-grid{display:grid;grid-template-columns:1fr;gap:8px;margin-top:14px}
+  @media (min-width:640px){.follow-grid{grid-template-columns:1fr 1fr}}
   .follow-btn{
-    display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0;
-    background:var(--card);border:2px solid var(--line);border-radius:16px;
-    padding:13px 14px;min-height:64px;box-shadow:var(--shadow);
+    display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0;
+    background:var(--card);border:2px solid var(--line);border-radius:12px;
+    padding:9px 12px;min-height:48px;box-shadow:var(--shadow);
   }
   .follow-btn>*{min-width:0}
-  .follow-btn .t2{overflow-wrap:anywhere}
+  .follow-btn .frow{display:flex;align-items:baseline;gap:8px;min-width:0}
+  .follow-btn .t2{white-space:nowrap}
   .follow-btn:active{transform:scale(.98)}
   .follow-btn .mark{
-    flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
-    font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:19px;color:#fff;
+    flex:none;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+    font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:16px;color:#fff;
   }
   .mark-x{background:#191919}.mark-ig{background:#c13584}.mark-th{background:#3d3d3d}.mark-note{background:#2ea87e}.mark-yt{background:#e62117}
   .follow-btn.wide{grid-column:1/-1}
   @media (prefers-color-scheme: dark){
     .mark-x{background:#f2f2f2;color:#111}.mark-th{background:#f2f2f2;color:#111}
   }
-  .follow-btn .t1{font-weight:800;font-size:16.5px;line-height:1.3}
+  .follow-btn .t1{font-weight:800;font-size:15px;line-height:1.3;white-space:nowrap}
   .follow-btn .t2{font-size:12.5px;color:var(--ink-soft);line-height:1.35}
   .follow-btn .go{margin-left:auto;color:var(--accent);font-weight:900;font-size:18px}
 
@@ -342,27 +344,27 @@
       <div class="follow-grid" aria-label="5つの媒体へのリンク">
         <a class="follow-btn" href="https://x.com/nekora_tesla" target="_blank" rel="noopener">
           <span class="mark mark-x">𝕏</span>
-          <span><span class="t1">X</span><br /><span class="t2">@nekora_tesla<br />毎日のつぶやきと動画</span></span>
+          <span class="frow"><span class="t1">X</span><span class="t2">@nekora_tesla</span></span>
           <span class="go">›</span>
         </a>
         <a class="follow-btn" href="https://www.instagram.com/nekora_tesla" target="_blank" rel="noopener">
           <span class="mark mark-ig">◎</span>
-          <span><span class="t1">Instagram</span><br /><span class="t2">@nekora_tesla<br />リールと写真</span></span>
+          <span class="frow"><span class="t1">Instagram</span><span class="t2">@nekora_tesla</span></span>
           <span class="go">›</span>
         </a>
         <a class="follow-btn wide" href="https://www.youtube.com/channel/UCrOzsN6kTtSyQFmGUx7plJA" target="_blank" rel="noopener">
           <span class="mark mark-yt">▶</span>
-          <span><span class="t1">YouTube</span><br /><span class="t2">@nekora_tesla<br />動画シリーズを、続けて見られます</span></span>
+          <span class="frow"><span class="t1">YouTube</span><span class="t2">@nekora_tesla</span></span>
           <span class="go">›</span>
         </a>
         <a class="follow-btn" href="https://www.threads.com/@nekora_tesla" target="_blank" rel="noopener">
           <span class="mark mark-th">@</span>
-          <span><span class="t1">Threads</span><br /><span class="t2">@nekora_tesla<br />ゆるい日常と交流</span></span>
+          <span class="frow"><span class="t1">Threads</span><span class="t2">@nekora_tesla</span></span>
           <span class="go">›</span>
         </a>
         <a class="follow-btn" href="https://note.com/nekoratesla" target="_blank" rel="noopener">
           <span class="mark mark-note">n</span>
-          <span><span class="t1">note</span><br /><span class="t2">ネコらテスラ研究所<br />読みものの記事</span></span>
+          <span class="frow"><span class="t1">note</span><span class="t2">ネコらテスラ研究所</span></span>
           <span class="go">›</span>
         </a>
       </div>
