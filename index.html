@@ -316,6 +316,19 @@
   .sim-inner .s3{font-size:13.5px;opacity:.92;margin:0}
   .sim-inner .arrow{margin-left:auto;font-size:24px;font-weight:900;flex:none}
 
+  /* ---------- テーマソング ---------- */
+  .song-box{
+    margin-top:46px;background:var(--card);border:2px solid var(--line);border-radius:var(--radius);
+    padding:20px 18px;box-shadow:var(--shadow);text-align:center;
+  }
+  .song-box p{margin:0;font-weight:800;font-size:15.5px}
+  .song-btn{
+    display:inline-flex;align-items:center;gap:8px;text-decoration:none;margin-top:14px;
+    background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:16px;
+    border-radius:999px;padding:13px 30px;min-height:52px;box-shadow:var(--shadow);
+  }
+  .song-btn:active{transform:scale(.98)}
+
   footer{margin-top:48px;border-top:2px solid var(--line);padding-top:22px;text-align:center}
   footer .f-name{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:19px}
   footer p{color:var(--ink-soft);font-size:13px;margin:6px 0 0}
@@ -631,6 +644,12 @@
       </div>
     </a>
   </section>
+
+  <!-- ⑥ テーマソング -->
+  <div class="song-box">
+    <p>研究所のテーマソング『モカの物語』― 名誉所長モカへの『ありがとう』を歌った曲です</p>
+    <a class="song-btn" href="moka-song.mp3" target="_blank" rel="noopener">▶ 聴く（2分43秒）</a>
+  </div>
 
   <footer>
     <p class="f-name">ネコらテスラ研究所</p>
