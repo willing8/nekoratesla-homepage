@@ -92,6 +92,20 @@
 
   /* ---------- ヒーロー ---------- */
   .hero{margin-top:18px}
+  .lang-row{display:flex;justify-content:flex-end;margin-bottom:10px}
+  .lang-btn{
+    display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+    background:var(--card);border:2px solid var(--line);border-radius:999px;
+    font-weight:800;font-size:14px;padding:8px 18px;min-height:44px;box-shadow:var(--shadow);
+  }
+  .lang-btn:active{transform:scale(.98)}
+  .hero-cta{
+    display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;
+    background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:16.5px;
+    border-radius:14px;padding:15px 18px;margin:18px auto 0;max-width:560px;min-height:54px;
+    box-shadow:var(--shadow);
+  }
+  .hero-cta:active{transform:scale(.99)}
   .hero-main{
     background:var(--bg-soft);border:2px solid var(--line);border-radius:24px;
     padding:26px 18px 24px;text-align:center;box-shadow:var(--shadow);
@@ -322,6 +336,9 @@
 
   <!-- ① ヒーロー -->
   <header class="hero">
+    <div class="lang-row">
+      <a class="lang-btn" href="https://sites.google.com/nekoratesla.com/nekora-tesla-lab/ホーム" target="_blank" rel="noopener" aria-label="English homepage">🌐 EN</a>
+    </div>
     <div class="hero-main">
       <span class="place">📍 札幌の研究所</span>
       <h1>ネコらテスラ研究所</h1>
@@ -343,6 +360,7 @@
           </g>
         </svg>
       </div>
+      <a class="hero-cta" href="https://www.youtube.com/playlist?list=PLUJnaL4xulKs" target="_blank" rel="noopener">▶ まずはモカの子守日記を見る</a>
     </div>
     <div class="hero-under">
       <p class="lead">猫4匹が、毎日なにかを研究中。<strong>猫の気持ちを観察</strong>して、<strong>猫の良さ</strong>を伝え、<strong>猫から学んだこと</strong>を、<strong>日々の何気ない日常</strong>と一緒にクスッと笑える感じでお届けします。まずは好きな場所から、のぞいてみてくださいにゃ🐾</p>
